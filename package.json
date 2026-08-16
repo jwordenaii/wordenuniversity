@@ -7,7 +7,9 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "prebuild": "node scripts/build-courses.mjs",
+    "courses": "node scripts/build-courses.mjs"
   },
   "dependencies": {
     "react": "^19.2.6",

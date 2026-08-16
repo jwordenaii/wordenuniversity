@@ -1,0 +1,812 @@
+[
+  {
+    "id": "paving",
+    "icon": "🛣️",
+    "title": "Asphalt Paving Fundamentals",
+    "sub": "The Worden Standard — Base, Mat & Compaction",
+    "price": "$199",
+    "hours": "3.5",
+    "desc": "The core trade course. Why mats fail, what the numbers on the spec sheet actually mean, and the four Worden Standards that are not negotiable on any Worden job. Required for every paving crew member before running a screed or a roller.",
+    "audience": "Paving crews · Foremen · Estimators",
+    "modules": [
+      {
+        "id": "p1",
+        "title": "Why Pavement Fails",
+        "mins": 20,
+        "content": "Almost every asphalt failure traces back to one of three things: water, a bad base, or bad compaction. The mat on top is the part the customer sees, but it is rarely where the failure starts.\n\nWATER is the number one enemy. It gets in through cracks and joints, saturates the base, and then freezes. Water expands about 9% when it freezes. That expansion lifts and cracks the pavement from underneath. In Central Virginia we run roughly 30 freeze-thaw cycles a year — every one of them widens whatever crack is already there.\n\nA BAD BASE cannot be fixed by more asphalt. If the stone base is thin, contaminated with soil, or sitting on a soft subgrade, the pavement flexes under every load. Flexing is fatigue. Fatigue is alligator cracking. Laying a thicker mat over a pumping subgrade buys you one to two winters, and then you are back — except now the customer paid twice.\n\nBAD COMPACTION is the failure nobody sees until it is too late. Under-compacted asphalt has too much air void space. Air voids let water and air in, the binder oxidises faster, and the mat ravels and comes apart from the surface down. Every 1% of additional air voids above target costs roughly 10% of the pavement's service life. That is why the compaction number matters more than almost anything else on the job.\n\nCommon failure types you should be able to name on sight:\n• Alligator cracking — interconnected cracks, load-related, means base or subgrade failure\n• Rutting — channels in the wheel path, means unstable mix or under-compacted base\n• Raveling — surface aggregate coming loose, means low compaction or segregated mix\n• Block cracking — large rectangles, means binder aged and shrank, usually age-related not load\n• Potholes — the end stage of a crack that let water into the base\n\nRead the failure before you quote the fix. Sealcoating alligator cracking is throwing the customer's money away, and they will remember who did it."
+      },
+      {
+        "id": "p2",
+        "title": "Subgrade and Stone Base",
+        "mins": 25,
+        "content": "The structure carries the load. The asphalt distributes it. Get the structure wrong and nothing above it can save the job.\n\nSUBGRADE is the native soil. In Central Virginia that is typically Piedmont clay-loam, which holds water against the stone. Clay shrinks in drought and swells when saturated, so pavement built directly on it moves seasonally.\n\nProof rolling is how you find soft spots. Run a loaded truck across the prepared subgrade and watch. If the surface deflects, pumps water, or ruts under the tires, that area is soft. The fix is to undercut — dig out the soft material and replace it with stone — not to bridge it with more asphalt.\n\nSTONE BASE spreads the wheel load out over a wider area of subgrade. The Worden Standard is VDOT Section 315 structural stone base on every commercial scope. This is not optional and it is not a place to save money on a bid.\n\nWhy a graded aggregate base works:\n• It interlocks mechanically when compacted, forming a stable platform\n• It drains — water that gets in can get out instead of sitting under the mat\n• It bridges minor subgrade variation\n\nBase thickness depends on the traffic and the subgrade, not on what fits the budget. A residential driveway seeing cars and a light truck is a different structure from a lot seeing loaded trash trucks and delivery semis. Truck traffic is what governs — one loaded truck axle does more damage than thousands of car passes.\n\nDRAINAGE has to actually leave the site. A stone base that holds water is a bathtub. Confirm positive slope, confirm the water has somewhere to go, and confirm that somewhere is not the neighbor's property. Grade problems are the most expensive thing to discover after paving."
+      },
+      {
+        "id": "p3",
+        "title": "Mix, Temperature and Lift Thickness",
+        "mins": 20,
+        "content": "Hot mix asphalt is aggregate, binder and air. Control those three and you control the pavement.\n\nTEMPERATURE governs your entire working window. Asphalt is workable while it is hot and stops taking compaction once it cools below a certain point. Roll too hot and the mat shoves and checks. Roll too cold and you cannot reach density no matter how many passes you make — you will only crush aggregate and mark the surface.\n\nThe practical rule: compaction must be COMPLETE before the mat cools out of its compaction window. Everything about your rolling pattern is a race against that cooling curve. Cold weather, thin lifts, and wind all shorten it. A 1.5 inch surface lift on a windy 45°F day gives you a fraction of the time you get on a 3 inch lift at 80°F.\n\nCheck mat temperature behind the screed, not on the truck. Verify against the project specification and your mix design — do not run off memory, because required temperatures differ by mix type and by state DOT.\n\nLIFT THICKNESS is governed by aggregate size. The standard guidance is that compacted lift thickness should be at least three times the nominal maximum aggregate size for a surface mix, and four times for a base mix. Below that ratio, the large stones cannot re-orient during rolling — they lock against each other and you cannot achieve density.\n\nToo thin is the more common mistake: it looks like a savings on the bid and it guarantees a compaction failure.\n\nSEGREGATION is the mix separating so coarse aggregate collects in one place and fines in another. You can see it — a coarse, open-textured patch in an otherwise uniform mat. Segregated areas ravel early. Causes include poor truck loading practice, letting the hopper run empty between trucks, and mishandling at the wings. Never run the hopper down to the wings between loads.\n\nTACK COAT bonds the new lift to what is underneath. Without a proper bond the layers behave as separate thin slabs instead of one structure, and the surface slips and cracks. Tack must be uniform and it must break (turn from brown to black) before paving over it."
+      },
+      {
+        "id": "p4",
+        "title": "Compaction — The 96% Standard",
+        "mins": 25,
+        "content": "Compaction is where the money is made or lost, and it is the Worden Standard that gets checked first.\n\nTHE STANDARD: 96% Marshall Unit Weight, minimum. That is a floor, not a target to negotiate down to. Specifications elsewhere may allow less. On a Worden job the floor is 96%.\n\nWhy this number: density and air voids are two ways of saying the same thing. Higher density means fewer interconnected air voids, which means less water intrusion, slower binder oxidation, and a longer service life. The relationship is steep — small density shortfalls cost large fractions of pavement life. Under-compacting to save an hour of roller time can cost years of service.\n\nTHE THREE ROLLING PHASES:\n\n1. Breakdown rolling — the first and most important pass, done while the mat is hottest. This is where most of your density is achieved. Stay close behind the paver.\n\n2. Intermediate rolling — additional density, typically with a pneumatic roller on many mixes, kneading the surface and sealing it.\n\n3. Finish rolling — removes roller marks and produces the final smooth surface. Done static, at the cool end of the window. Finish rolling adds appearance, not density.\n\nROLLING DISCIPLINE:\n• Keep the drive wheel toward the paver\n• Overlap passes; do not leave an uncompacted strip between passes\n• Never stop a roller on hot mat — it leaves a permanent depression\n• Reverse gradually; abrupt direction changes shove the mat\n• Keep the drum wet enough not to pick up material, not so wet it cools the mat\n\nJOINTS are the weakest part of any pavement, and longitudinal joints are where most surface failures begin. A joint that is not properly compacted is an open seam for water. Notch, overlap and roll joints deliberately — this is where a careless crew creates a callback two winters out.\n\nDensity is verified by testing — nuclear gauge or cores, per the project specification. If the number is short, the answer is to find out why, not to write it down differently."
+      },
+      {
+        "id": "p5",
+        "title": "The Oil Shield and Estimating Reality",
+        "mins": 15,
+        "content": "Liquid asphalt binder is a petroleum product, and its price moves with the oil market. That movement is the single biggest uncontrolled cost in a paving bid.\n\nTHE WORDEN OIL SHIELD: every estimate carries a ±$9/ton liquid asphalt price buffer. This is a standing standard, not a per-job decision.\n\nWhy it exists: a job quoted in February and paved in July can face a materially different binder cost. Without a buffer, one of two bad things happens — the company eats the increase and the job loses money, or the customer gets a surprise change order and loses trust. The shield protects both sides. It lets us hold a price honestly.\n\nWhat this means in the field: if you are asked to estimate tonnage, be accurate. The shield covers market movement, not sloppy quantity takeoffs.\n\nTONNAGE MATH you should be able to do:\n\nCompacted asphalt weighs roughly 145–150 lbs per cubic foot depending on mix. The working shortcut used across the industry is about 110 lbs per square yard per inch of thickness — roughly 0.055 tons per square yard per inch.\n\nExample: a lot 100 ft × 200 ft getting 2 inches of surface.\n• Area = 20,000 sq ft ÷ 9 = 2,222 sq yd\n• Tons ≈ 2,222 × 2 in × 0.055 = about 244 tons\n\nAlways verify against the mix's actual unit weight and add for waste, thickness variation, and any deeper areas. Under-ordering shuts a crew down mid-mat and creates a cold joint that should never have existed.\n\nWHAT KILLS MARGIN:\n• Mobilisation not covered — moving equipment costs the same for a small job as a large one\n• Not pricing the base work found after demo\n• Travel and per diem on out-of-region work\n• Weather days on a fixed-price schedule\n• Failing to document changed conditions when they appear"
+      },
+      {
+        "id": "p6",
+        "title": "Weather, Season and Saying No",
+        "mins": 15,
+        "content": "The most profitable decision a foreman makes some days is not to pave.\n\nTEMPERATURE AND SEASON: cold ground pulls heat out of the mat from below while air and wind pull it from above. The colder the surface, the shorter the compaction window. Late-season and cold-weather paving demands thicker lifts, tighter roller timing, and more crew discipline — and some conditions simply do not permit a compliant mat.\n\nAlways check the project specification for the minimum surface and air temperatures allowed for the mix being placed. These limits vary by mix type and by state DOT. Where the spec sets a limit, that limit governs, not the crew's optimism.\n\nRAIN: do not pave on a wet surface, and stop when rain begins. Water at the tack line destroys the bond. Water in the mat causes stripping. A mat placed in the rain will look acceptable on the day it is placed and fail early, and the customer will remember that it was raining.\n\nMOISTURE IN THE BASE: a base that is saturated will not support compaction. Proof roll after heavy rain, not before it.\n\nCRACK SEALING SEASON: crack sealing before winter is the cheapest work a property manager can buy, because it keeps water out of the base through the freeze-thaw cycles. Selling that work in the fall is honest value, not an upsell.\n\nSAYING NO: turning down a day of paving when conditions are wrong protects the customer, the crew and the company's name. Every failed mat gets attached to the name on the truck for years. J. Worden & Sons has been paving since 1984 — that reputation was built by crews who stopped when they should have stopped.\n\nWhen you are unsure, call it in. Nobody has ever been disciplined at this company for stopping a pour to ask."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What is the Worden Standard minimum compaction?",
+        "opts": [
+          "92% Marshall Unit Weight",
+          "94% Marshall Unit Weight",
+          "96% Marshall Unit Weight",
+          "98% Marshall Unit Weight"
+        ]
+      },
+      {
+        "q": "A driveway shows interconnected cracks in the wheel path. What does this indicate?",
+        "opts": [
+          "Normal aging — sealcoat it",
+          "Alligator cracking — base or subgrade failure",
+          "Block cracking — binder shrinkage",
+          "Raveling — low compaction"
+        ]
+      },
+      {
+        "q": "Which Worden Standard governs the structural stone base?",
+        "opts": [
+          "ASTM C90",
+          "ACI 318",
+          "VDOT Section 315",
+          "AASHTO T99"
+        ]
+      },
+      {
+        "q": "Why is under-compaction so damaging?",
+        "opts": [
+          "It makes the surface look rough",
+          "Excess air voids let in water and air, accelerating oxidation and raveling",
+          "It wastes asphalt tonnage",
+          "It only affects appearance"
+        ]
+      },
+      {
+        "q": "Which rolling phase achieves most of the density?",
+        "opts": [
+          "Breakdown rolling",
+          "Intermediate rolling",
+          "Finish rolling",
+          "Static proof rolling"
+        ]
+      },
+      {
+        "q": "What is the Worden Oil Shield?",
+        "opts": [
+          "A tarp over the asphalt truck",
+          "A ±$9/ton liquid asphalt price buffer in all estimates",
+          "A sealcoat additive",
+          "Insurance on fuel purchases"
+        ]
+      },
+      {
+        "q": "Compacted lift thickness should generally be at least how many times the nominal maximum aggregate size for a surface mix?",
+        "opts": [
+          "One time",
+          "Two times",
+          "Three times",
+          "Ten times"
+        ]
+      },
+      {
+        "q": "You find a soft, pumping area during proof rolling. The correct action is:",
+        "opts": [
+          "Add extra asphalt over that area",
+          "Undercut and stone-replace the soft material",
+          "Pave it and note it on the invoice",
+          "Roll it more with a heavier roller"
+        ]
+      },
+      {
+        "q": "Approximately how many tons of asphalt for 2,222 sq yd at 2 inches?",
+        "opts": [
+          "About 120 tons",
+          "About 244 tons",
+          "About 480 tons",
+          "About 1,100 tons"
+        ]
+      },
+      {
+        "q": "Rain begins mid-pour. What is the correct call?",
+        "opts": [
+          "Finish the load, it is already paid for",
+          "Speed up the rollers",
+          "Stop paving — water destroys the tack bond and causes stripping",
+          "Continue but add extra tack"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "trafficcontrol",
+    "icon": "🚧",
+    "title": "Work Zone Traffic Control",
+    "sub": "MUTCD Part 6 · Flagging · Setup",
+    "price": "$149",
+    "hours": "2.5",
+    "desc": "Work zones kill crew members and motorists every year, and struck-by is one of OSHA's Fatal Four. This course covers temporary traffic control layout, flagger procedure, and the setup and takedown sequence that keeps a crew alive.",
+    "audience": "All field crew · Flaggers · Foremen",
+    "modules": [
+      {
+        "id": "t1",
+        "title": "Why Work Zones Kill",
+        "mins": 15,
+        "content": "Struck-by incidents are one of OSHA's Fatal Four and a leading cause of construction fatalities. In road work, the hazard comes from two directions: public traffic entering the work space, and your own equipment operating inside it.\n\nInternal traffic — your own trucks, pavers and rollers — accounts for a large share of work zone worker deaths. Backing vehicles are especially dangerous. A roller operator has severely limited rear visibility, and asphalt equipment is loud enough that a worker may not hear a machine behind them.\n\nThe controls that actually work, in order:\n1. Separate workers from traffic entirely where possible (road closure, detour)\n2. Physical barriers where separation is not possible\n3. Channelising devices and clear layout\n4. High-visibility apparel and spotters\n\nHigh-visibility apparel is the LAST control, not the first. A vest does not stop a vehicle. It is required, and it is not a substitute for a properly laid out work zone.\n\nAPPAREL REQUIREMENTS: workers exposed to traffic or mobile equipment must wear high-visibility safety apparel meeting ANSI/ISEA 107. Class 2 is the general requirement for roadway work; higher visibility classes are used for higher-speed roadways and for night work. Flaggers have their own requirements — see the flagging module.\n\nNIGHT WORK adds glare, reduced depth perception and impaired drivers. Lighting the work area is required, and lighting must be aimed so it does not blind approaching traffic."
+      },
+      {
+        "id": "t2",
+        "title": "The Parts of a Temporary Traffic Control Zone",
+        "mins": 20,
+        "content": "Every compliant work zone has the same anatomy, laid out in MUTCD Part 6. Learn the parts by name — this is the vocabulary used on plans and by inspectors.\n\nADVANCE WARNING AREA — where drivers are first told something is ahead. Signs are placed far enough back that a driver has time to read, understand and react. Sign spacing increases with road speed; a 25 mph residential street and a 55 mph highway are laid out very differently.\n\nTRANSITION AREA — where traffic is moved out of its normal path. This contains the TAPER, formed by channelising devices (cones, drums, barricades).\n\nBUFFER SPACE — an empty area between the traffic and the work. It is deliberately kept clear: no workers, no equipment, no material storage. It exists to absorb an errant vehicle before it reaches the crew. Putting the tack truck in the buffer space defeats its entire purpose.\n\nACTIVITY AREA — where the work happens, containing the work space itself.\n\nTERMINATION AREA — where traffic returns to normal, typically ending with an END ROAD WORK sign.\n\nTAPER LENGTH is calculated, not eyeballed. The merging taper length L depends on the offset width and the posted speed:\n• For speeds of 40 mph or less: L = WS² ÷ 60\n• For speeds of 45 mph or more: L = W × S\nwhere W is the offset width in feet and S is the posted speed in mph.\n\nExample: closing a 12-foot lane on a 30 mph road. L = 12 × 900 ÷ 60 = 180 feet. On a 50 mph road with the same offset: L = 12 × 50 = 600 feet. Same closure, more than three times the taper.\n\nGetting taper length wrong is one of the most common and most dangerous setup errors. Too short a taper gives drivers no room to merge."
+      },
+      {
+        "id": "t3",
+        "title": "Flagging Procedure",
+        "mins": 20,
+        "content": "A flagger controls traffic with legal authority. Doing it wrong gets people killed, so the procedure is standardised and not open to improvisation.\n\nEQUIPMENT:\n• STOP/SLOW paddle — the primary and preferred hand-signalling device, octagonal, minimum 18 inches wide with 6-inch letters; 24-inch paddles are used on higher-speed roadways\n• High-visibility apparel meeting the applicable ANSI/ISEA 107 requirements; retroreflective apparel for night work\n• Hard hat\n• A means of communication with the other flagger — radio, not shouting\n\nTHE THREE SIGNALS:\n1. To STOP traffic — face traffic, hold the STOP paddle steady toward approaching drivers, raise the free arm with palm toward traffic\n2. To let traffic PROCEED — face traffic, hold the SLOW paddle toward drivers, motion with the free hand to proceed\n3. To SLOW traffic — face traffic, hold the SLOW paddle toward drivers, and motion up and down with the free hand\n\nPOSITION:\n• Stand on the shoulder next to the controlled lane, not in the open traffic lane\n• Stand alone — no crew members standing with you, no distractions\n• Stand where you are clearly visible with an escape route available\n• Never stand where you would be struck if a vehicle failed to stop\n• Be visible far enough in advance that traffic can stop safely\n\nNEVER:\n• Never turn your back on approaching traffic\n• Never leave your post until relieved\n• Never use a cell phone while flagging\n• Never assume a driver has seen you\n\nTWO-FLAGGER COORDINATION on one-lane, two-way operations: only one direction moves at a time, and the flaggers must confirm the section is clear before releasing the opposing direction. A pilot vehicle is used on long or curved sections where the flaggers cannot see each other.\n\nTraining and certification requirements for flaggers vary by state. Virginia and most state DOTs require flagger certification for work on their roadways. Do not put an uncertified person on a paddle."
+      },
+      {
+        "id": "t4",
+        "title": "Setup and Takedown Sequence",
+        "mins": 15,
+        "content": "More crew members are hurt setting up and tearing down work zones than working inside them, because during setup the protection does not exist yet.\n\nSETUP — always work WITH the direction of traffic, starting with the advance warning signs furthest upstream and moving toward the work area:\n1. Place advance warning signs first, furthest from the work\n2. Place the transition and taper devices\n3. Establish the buffer space\n4. Last, occupy the work area\n\nThis order means that by the time anyone is near the work space, drivers have already been warned and channelised.\n\nTAKEDOWN — the exact reverse. Remove devices closest to the work first and work upstream against the order of installation, removing the advance warning signs last. Never remove the advance warning while crew are still exposed downstream.\n\nDEVICE CONDITION matters legally and practically. Cones and drums must be clean, upright, and retroreflective for night use. A flattened, asphalt-stained cone does not channelise anybody and is a citable deficiency.\n\nDURING WORK, continuously monitor the zone:\n• Devices get knocked over by traffic and wind — reset them immediately\n• Signs get turned or blocked\n• The work area moves as paving progresses, and the layout must move with it\n\nA work zone is not a setup-and-forget task. Assign someone responsibility for maintaining it.\n\nACCOMMODATING PEDESTRIANS: if the work blocks a sidewalk or pedestrian route, a safe alternate route must be provided. Pedestrians will not walk a long detour — if the alternate route is unreasonable they will walk into the roadway, which is now your hazard. Routes must also remain accessible to people with disabilities."
+      },
+      {
+        "id": "t5",
+        "title": "Backing, Spotters and Internal Traffic",
+        "mins": 15,
+        "content": "Your own equipment is a leading killer inside the work zone.\n\nBACKING is the highest-risk routine operation on a paving job. Dump trucks back to the paver repeatedly, all day, with a crew working around them.\n\nRULES:\n• Use a spotter whenever a vehicle backs where the operator's view is obstructed\n• The spotter stays in the driver's mirror view at all times — if the spotter cannot see the driver's face or mirrors, the driver cannot see the spotter\n• The spotter never walks backward, and never positions between the backing vehicle and any fixed object\n• Agree hand signals before the shift, not during the manoeuvre\n• If the spotter loses sight of the driver, the vehicle stops — no exceptions\n• Reverse alarms are required and must work, but an alarm is not a substitute for a spotter\n\nBLIND SPOTS: rollers and pavers have severe blind areas. Never assume an operator sees you. Make eye contact before entering the machine's swing or travel path, and stay out of the pinch point between the roller and the paver.\n\nHOT ASPHALT is its own hazard. Mix is placed at temperatures that cause immediate severe burns on contact. Long sleeves, heat-resistant gloves, and boots rated for hot asphalt are required. Never reach into the auger or hopper area while the machine is running.\n\nAN INTERNAL TRAFFIC CONTROL PLAN establishes where trucks enter, circulate, and exit the work area, keeping vehicle paths separated from where workers are on foot. On larger jobs this should be briefed at the tailgate meeting and physically walked before work starts.\n\nThe question to ask at every tailgate meeting: where will the trucks be, and where will people be standing?"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What is the purpose of the buffer space?",
+        "opts": [
+          "Material storage close to the work",
+          "An empty area to absorb an errant vehicle before it reaches workers",
+          "Parking for the crew's trucks",
+          "A place for flaggers to stand"
+        ]
+      },
+      {
+        "q": "Taper length for a 12-ft lane closure on a 30 mph road (L = WS²/60) is approximately:",
+        "opts": [
+          "60 feet",
+          "180 feet",
+          "360 feet",
+          "600 feet"
+        ]
+      },
+      {
+        "q": "For posted speeds of 45 mph or more, taper length is calculated as:",
+        "opts": [
+          "L = WS²/60",
+          "L = W × S",
+          "L = S ÷ W",
+          "A flat 100 feet"
+        ]
+      },
+      {
+        "q": "Correct work zone SETUP order is:",
+        "opts": [
+          "Occupy the work area first, then place signs",
+          "Advance warning signs first, then taper, then occupy the work area",
+          "Place cones first, signs last",
+          "Order does not matter"
+        ]
+      },
+      {
+        "q": "Correct TAKEDOWN order is:",
+        "opts": [
+          "Same order as setup",
+          "Remove advance warning signs first",
+          "Reverse of setup — advance warning signs removed last",
+          "Remove everything simultaneously"
+        ]
+      },
+      {
+        "q": "What is the primary and preferred flagger hand-signalling device?",
+        "opts": [
+          "A red flag",
+          "A STOP/SLOW paddle",
+          "A flashlight",
+          "Hand signals alone"
+        ]
+      },
+      {
+        "q": "A spotter loses sight of the backing driver. What happens?",
+        "opts": [
+          "The spotter shouts louder",
+          "The vehicle keeps backing slowly",
+          "The vehicle stops immediately",
+          "The spotter walks backward to keep up"
+        ]
+      },
+      {
+        "q": "High-visibility apparel in the hierarchy of controls is:",
+        "opts": [
+          "The first and most important control",
+          "The last control — it does not stop a vehicle",
+          "Only required at night",
+          "Optional if cones are used"
+        ]
+      },
+      {
+        "q": "Work blocks a public sidewalk. What is required?",
+        "opts": [
+          "Nothing — pedestrians will find their way",
+          "A safe, accessible alternate pedestrian route",
+          "A sign telling pedestrians to use the road",
+          "Close the sidewalk with no alternative"
+        ]
+      },
+      {
+        "q": "A reverse alarm is sounding on a dump truck backing toward the paver. This means:",
+        "opts": [
+          "A spotter is no longer needed",
+          "The area behind is confirmed clear",
+          "The alarm is required but is not a substitute for a spotter",
+          "Workers may cross behind if they hurry"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dot",
+    "icon": "🚛",
+    "title": "DOT Compliance for Crew Drivers",
+    "sub": "CDL · Medical Cards · Hours of Service",
+    "price": "$149",
+    "hours": "2.5",
+    "desc": "A driver put out of service takes a truck and a crew with him. This course covers what triggers CDL requirements, how the DOT medical card works, hours of service including the short-haul exception, and the inspection items that most often shut a paving truck down.",
+    "audience": "Drivers · Foremen · Dispatch",
+    "modules": [
+      {
+        "id": "d1",
+        "title": "When a CDL Is Required",
+        "mins": 20,
+        "content": "A Commercial Driver's License is required based on the vehicle, not the job title. Federal rules define a Commercial Motor Vehicle (CMV) for CDL purposes as any of the following:\n\n• A single vehicle with a Gross Vehicle Weight Rating (GVWR) of 26,001 pounds or more\n• A combination with a Gross Combination Weight Rating of 26,001 pounds or more where the towed unit is over 10,000 pounds GVWR\n• A vehicle designed to transport 16 or more passengers including the driver\n• Any size vehicle transporting hazardous materials requiring placards\n\nRATING, NOT ACTUAL LOAD. This is the point that catches contractors out. A truck with a 26,001 lb GVWR needs a CDL-qualified driver even when it is running empty. The manufacturer's rating on the door jamb governs, not what is on the scale today.\n\nCLASSES:\n• Class A — combination vehicles at or above 26,001 lbs GCWR with a towed unit over 10,000 lbs\n• Class B — single vehicles at or above 26,001 lbs GVWR\n• Class C — smaller vehicles carrying placarded hazmat or 16+ passengers\n\nWatch the trailer. A pickup under 26,001 lbs towing a heavy equipment trailer can push the combination over the threshold and into Class A territory. Crews move skid steers and rollers on trailers constantly — this is the most commonly missed CDL trigger in construction.\n\nENDORSEMENTS may be required: tanker (N) for liquid in bulk, hazmat (H) for placarded loads. Tack and emulsion hauling can trigger these depending on quantity and packaging.\n\nCONSEQUENCES of running without proper licensure: the driver is placed out of service, the company is cited, and insurance coverage for an incident can be jeopardised — which is the part that can end a company."
+      },
+      {
+        "id": "d2",
+        "title": "The DOT Medical Card",
+        "mins": 15,
+        "content": "Interstate CMV drivers must be medically certified by a examiner listed on the FMCSA National Registry. The result is the Medical Examiner's Certificate — the medical card.\n\nDURATION: a certificate is valid for a maximum of 24 months. An examiner may issue a shorter certification — commonly one year or less — when a condition needs monitoring, such as controlled hypertension, diabetes managed with insulin, or sleep apnea under treatment. Many drivers therefore hold cards well short of two years, and assuming everyone is on a 24-month cycle is how a crew loses a driver unexpectedly.\n\nWHAT THE EXAM COVERS: vision, hearing, blood pressure, urinalysis, and a review of medical history including cardiovascular, neurological, respiratory and musculoskeletal conditions, plus current medications.\n\nDISQUALIFYING AND CONDITIONAL ITEMS include uncontrolled hypertension, certain cardiac conditions, epilepsy or seizure disorders, and untreated sleep apnea. Many are manageable with treatment and documentation — the failure mode is usually a driver who did not bring documentation to the exam, not a driver who is genuinely unfit.\n\nTHE WORDEN STANDARD — ZERO-DOWNTIME DOT MEDICAL: crew scheduling is built so a medical expiry never takes a driver off the board unexpectedly. That means tracking every card's expiry date, scheduling the re-exam well in advance of expiry, and treating an approaching expiry as a scheduling constraint like any other.\n\nAn expired medical card means the driver is not qualified. The truck does not roll. On a paving day that can idle an entire crew and a plant order — which is why this is tracked as a company standard and not left to the individual.\n\nDrivers must also self-report to their employer and licensing state any conviction for a traffic violation (other than parking) within the required timeframe, and any licence suspension immediately."
+      },
+      {
+        "id": "d3",
+        "title": "Hours of Service and the Short-Haul Exception",
+        "mins": 20,
+        "content": "Hours of Service rules limit driving time to reduce fatigue crashes. For property-carrying drivers the core limits are:\n\n• 11-HOUR DRIVING LIMIT — a maximum of 11 hours driving after 10 consecutive hours off duty\n• 14-HOUR WINDOW — driving is not permitted beyond the 14th consecutive hour after coming on duty. This window does not pause for breaks, fuel, or waiting at the plant. Once it starts, it runs.\n• 30-MINUTE BREAK — required after 8 cumulative hours of driving time without at least a 30-minute interruption of driving status\n• 60/70-HOUR LIMIT — 60 hours in 7 consecutive days, or 70 hours in 8 consecutive days, depending on whether the carrier operates every day of the week\n• 34-HOUR RESTART — the weekly limit may be reset with 34 consecutive hours off duty\n\nThe 14-hour window is what catches paving crews. A driver who comes on duty at 5:00 AM cannot drive after 7:00 PM, no matter how much of the 11 driving hours remains unused. Long waits at the plant burn the window without accumulating driving time.\n\nTHE SHORT-HAUL EXCEPTION is the one most relevant to local paving work. A driver may be exempt from the electronic logging device requirement if they:\n• Operate within a 150 air-mile radius of their normal work reporting location\n• Return to that reporting location and are released from duty within 14 consecutive hours\n• Do not exceed the driving limits\n\nUnder the exception the carrier must still maintain accurate time records showing the start and end of the duty day and total hours on duty. Records must be retained per the regulation.\n\nIMPORTANT: the short-haul exception removes the ELD/logbook requirement. It does not remove the driving limits, and it does not remove the requirement to keep records. Losing the exception on a single day — an out-of-radius job, or a day that runs past 14 hours — puts that day's log requirements back in force.\n\nPERSONAL CONVEYANCE and yard moves have specific rules. Do not guess at duty status; ask dispatch."
+      },
+      {
+        "id": "d4",
+        "title": "Pre-Trip Inspection and Out-of-Service Items",
+        "mins": 15,
+        "content": "A driver is required to be satisfied the vehicle is in safe operating condition before driving, and to review the last driver vehicle inspection report where one was required.\n\nThe pre-trip is a legal obligation and the cheapest insurance available. Items that most often place a construction truck out of service:\n\nBRAKES — the single largest category of out-of-service violations. Check for air leaks, adequate pressure build, proper pushrod stroke, and no cracked or missing components. Air brake system checks are part of the required routine on air-braked vehicles.\n\nTIRES — tread depth, sidewall damage, proper inflation, and no exposed cord or belt material. Flat or unsafe tires are an immediate out-of-service condition.\n\nLIGHTS AND REFLECTORS — all required lamps working, lenses intact, reflective tape present and clean. Asphalt film over lights and reflective tape is common on paving trucks and is a citable defect.\n\nLOAD SECUREMENT — equipment on a trailer must be secured per the cargo securement rules, with adequate tiedowns for the weight and, for heavy equipment, securement at the required points. Loose equipment is both a violation and a lethal hazard.\n\nCOUPLING DEVICES — fifth wheel, pintle hooks, safety chains. Check every connection every time.\n\nDOCUMENTATION carried in the cab: current licence with proper class and endorsements, current medical certificate, registration, insurance, and hours records as applicable.\n\nDEFECTS FOUND: report them. A driver who documents a defect and takes the truck out of service is doing the job correctly. A driver who runs a known defect transfers liability to himself and to the company, and if an incident follows, that written record will be found.\n\nPost-trip inspection reports are required where the regulation applies, and defects must be certified as repaired before the vehicle is dispatched again."
+      },
+      {
+        "id": "d5",
+        "title": "Drug and Alcohol Testing and the Clearinghouse",
+        "mins": 15,
+        "content": "CDL drivers in safety-sensitive functions are subject to a federally mandated testing program. Employers must have a program in place; there is no small-company exemption.\n\nREQUIRED TESTING SITUATIONS:\n• Pre-employment — before performing any safety-sensitive function\n• Random — unannounced, at the federally set annual rates\n• Post-accident — required under specific accident criteria involving a fatality, an injury requiring immediate medical treatment away from the scene, or disabling vehicle damage combined with a citation\n• Reasonable suspicion — based on specific, contemporaneous, articulable observations by a trained supervisor\n• Return-to-duty and follow-up — after a violation, managed through the return-to-duty process\n\nSUPERVISOR TRAINING: supervisors who may make reasonable-suspicion determinations must receive training on the symptoms of drug use and alcohol misuse. Without that training, a reasonable-suspicion test cannot be properly ordered.\n\nALCOHOL PROHIBITIONS: a driver may not perform safety-sensitive functions with an alcohol concentration at or above the prohibited level, may not use alcohol within the specified period before performing safety-sensitive functions, and may not use alcohol for the specified period after an accident where post-accident testing is required.\n\nTHE FMCSA CLEARINGHOUSE is a federal database of drug and alcohol program violations. Employers must query it before hiring a CDL driver and annually for current drivers. Drivers must register and grant consent for full queries. A violation recorded in the Clearinghouse prohibits a driver from performing safety-sensitive functions until the return-to-duty process is completed.\n\nREFUSAL TO TEST is treated the same as a positive result. That includes failing to appear, leaving the collection site, and failing to provide a sufficient specimen without a valid medical explanation.\n\nA driver with a prohibited status who is allowed to drive exposes the company to severe penalties and, in a serious incident, to punitive liability. Verify status before dispatch, not after."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "A CDL requirement is triggered by:",
+        "opts": [
+          "The actual weight loaded that day",
+          "The vehicle's Gross Vehicle Weight Rating",
+          "The driver's years of experience",
+          "Whether the job crosses a state line"
+        ]
+      },
+      {
+        "q": "What is the maximum validity period of a DOT medical certificate?",
+        "opts": [
+          "12 months",
+          "24 months",
+          "36 months",
+          "60 months"
+        ]
+      },
+      {
+        "q": "A driver comes on duty at 5:00 AM. Under the 14-hour window, driving must stop by:",
+        "opts": [
+          "4:00 PM",
+          "5:00 PM",
+          "7:00 PM",
+          "Whenever 11 driving hours are used"
+        ]
+      },
+      {
+        "q": "The 30-minute break is required after how many cumulative hours of driving?",
+        "opts": [
+          "4 hours",
+          "6 hours",
+          "8 hours",
+          "11 hours"
+        ]
+      },
+      {
+        "q": "The short-haul exception applies within what air-mile radius?",
+        "opts": [
+          "50 air-miles",
+          "100 air-miles",
+          "150 air-miles",
+          "250 air-miles"
+        ]
+      },
+      {
+        "q": "Under the short-haul exception, the carrier:",
+        "opts": [
+          "Has no record-keeping obligation at all",
+          "Must still keep accurate time records and observe driving limits",
+          "May exceed the 11-hour driving limit",
+          "Is exempt from medical certification"
+        ]
+      },
+      {
+        "q": "Which category produces the most out-of-service violations?",
+        "opts": [
+          "Brakes",
+          "Windshield wipers",
+          "Mirrors",
+          "Seat belts"
+        ]
+      },
+      {
+        "q": "The Worden 'Zero-Downtime DOT Medical' standard means:",
+        "opts": [
+          "Drivers skip physicals to avoid downtime",
+          "Medical expiry dates are tracked and re-exams scheduled in advance so no driver is lost unexpectedly",
+          "Only foremen need medical cards",
+          "Medical cards are optional for local work"
+        ]
+      },
+      {
+        "q": "A refusal to submit to a required drug test is treated as:",
+        "opts": [
+          "A warning only",
+          "The same as a positive result",
+          "A scheduling matter",
+          "Nothing, if the driver tests later"
+        ]
+      },
+      {
+        "q": "Before hiring a CDL driver, the employer must:",
+        "opts": [
+          "Query the FMCSA Clearinghouse",
+          "Only check the driving record",
+          "Do nothing if the driver has a valid CDL",
+          "Wait until after 90 days"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "equipment",
+    "icon": "⚙️",
+    "title": "Equipment Safety & Operation",
+    "sub": "Pavers · Rollers · Skid Steers · Loaders",
+    "price": "$149",
+    "hours": "2.5",
+    "desc": "Caught-in/between and struck-by are two of OSHA's Fatal Four, and both live around heavy equipment. This course covers pre-operation inspection, safe operation of the machines a paving crew touches daily, hot asphalt hazards, and lockout/tagout for maintenance.",
+    "audience": "Operators · Ground crew · Foremen",
+    "modules": [
+      {
+        "id": "e1",
+        "title": "Pre-Operation Inspection",
+        "mins": 15,
+        "content": "Every machine gets walked before it runs. Not glanced at from the cab — walked.\n\nTHE WALKAROUND:\n• Fluid levels: engine oil, hydraulic, coolant, fuel\n• Leaks: look at the ground under the machine as well as at the machine\n• Tires or tracks: condition, pressure, track tension\n• Guards and shields: present and secured — a missing guard is the direct cause of most caught-in injuries\n• Lights, horn, backup alarm: tested, not assumed\n• ROPS/FOPS structure: no cracks, no unauthorised modifications, no welding on the structure\n• Seat belt: present and functional\n• Steps and handholds: clean enough to use safely\n• Fire extinguisher: present, charged, in date\n\nHYDRAULIC LEAK WARNING: never search for a hydraulic leak with your hand. Hydraulic fluid escaping under pressure can penetrate skin and cause a severe injection injury that looks like a pinprick and can cost the limb. Use cardboard or paper to trace a leak, and treat any suspected injection injury as an immediate surgical emergency.\n\nDEFECT REPORTING: if a machine has a safety defect, tag it and take it out of service. An operator who reports a defect is doing the job right.\n\nMOUNTING AND DISMOUNTING: three points of contact at all times, face the machine, and never jump down. Slip-and-fall from equipment steps is one of the most common injuries on a paving crew and is entirely preventable.\n\nSTARTUP: seat belt on before starting, controls in neutral, sound the horn before starting and before moving, and confirm nobody is in the machine's path."
+      },
+      {
+        "id": "e2",
+        "title": "Rollers and Compaction Equipment",
+        "mins": 15,
+        "content": "Rollers are heavy, quiet from behind, and have severe blind spots. They kill ground crew.\n\nOPERATING RULES:\n• Know where every person on foot is before moving, every time\n• Sound the horn before starting movement and before changing direction\n• Never allow anyone to ride on the machine unless it has a seat designed for a passenger\n• Keep clear of the pinch point between the roller and the paver — this space closes without warning\n• Never stop on hot mat; it leaves a permanent depression\n• Reverse gradually — abrupt changes shove the mat and destabilise the machine\n\nSLOPES AND EDGES: rollers can roll over. Operate up and down a slope rather than across it where possible, and stay well back from unsupported edges. The edge of a fresh mat over a soft shoulder will give way under a roller. Working near an excavation or embankment demands a spotter and a defined stand-off distance.\n\nDRUM WATER: keep the drum wetted enough to prevent pickup. Check the water system and spray bars during the walkaround; a failed spray bar mid-mat forces a stop at the worst time.\n\nBLIND SPOTS: the operator cannot see directly behind or immediately alongside the drums. Never assume you have been seen. Make eye contact before entering the machine's path, and if you cannot see the operator's face, the operator cannot see you.\n\nSHUTDOWN: park on level ground, lower any raised components, apply the brake, and remove the key. Never leave a machine running unattended.\n\nHEARING: rollers and pavers routinely exceed the level at which hearing protection is required. Hearing loss is cumulative and permanent, and it is the injury crews notice twenty years too late."
+      },
+      {
+        "id": "e3",
+        "title": "Pavers and Hot Asphalt",
+        "mins": 15,
+        "content": "The paver is the centre of the operation and the most dangerous machine on the job for the ground crew working around it.\n\nHOT ASPHALT causes immediate, severe, full-thickness burns. Mix arrives hot enough that contact is not a matter of degree — it is an emergency.\n\nPPE for anyone working around hot mix:\n• Long sleeves and long pants — no shorts, no cut-off sleeves, ever\n• Heat-resistant gloves\n• Boots rated for hot asphalt contact, laced tight with pants outside the boot so material cannot get in\n• Eye protection\n\nBURN RESPONSE: cool the area with cool water. Do NOT attempt to peel hardened asphalt off skin — it takes the skin with it and turns a burn into a much worse wound. Cool it, cover it, and get the person to medical care. Removal is done by medical staff.\n\nAUGER AND HOPPER: never reach into the auger chamber, the hopper, or the conveyor while the machine is running. These are the caught-in points that take hands and arms. If material must be cleared, the machine is shut down first.\n\nHOPPER WINGS: folding the wings sends material forward and can splash hot mix. Ensure nobody is in the splash zone, and never fold wings to clear the hopper between trucks — running the hopper empty causes segregation and puts crew in the hazard area for no reason.\n\nTRUCK EXCHANGE: the highest-risk repeating moment of the day. The truck backs to the paver with crew working around both machines. A spotter directs; the paver operator and truck driver must have a clear, agreed signal; and no one stands between the truck and the paver.\n\nFUMES: asphalt fumes are an irritant, and exposure increases in enclosed or poorly ventilated areas. Work upwind where possible. In confined or enclosed placement, respiratory protection and a written program may be required.\n\nSCREED HEAT: screeds are heated. Burns from contact with a hot screed are common and preventable — treat the screed as hot at all times."
+      },
+      {
+        "id": "e4",
+        "title": "Skid Steers, Loaders and Excavators",
+        "mins": 15,
+        "content": "Skid steers cause a disproportionate number of construction fatalities relative to their size, mostly from crushing between the lift arms and the frame, and from bypassing the interlocks.\n\nSKID STEER SPECIFICS:\n• Enter and exit only through the front, with the bucket flat on the ground and the arms DOWN — never climb in or out under raised lift arms\n• Never bypass the seat bar, seat switch, or any interlock. Those interlocks exist because people have been crushed. Defeating one is a firing-level decision, not a shortcut.\n• Keep the load low while travelling — a raised load raises the centre of gravity and tips the machine\n• Travel up and down slopes with the heavy end uphill; on a loaded bucket that means bucket uphill\n• Never lift a person in a bucket or on the forks\n• Never work under a raised attachment unless it is on a positive mechanical support, not hydraulics alone\n\nATTACHMENTS: confirm the attachment is fully locked before use. An attachment that separates while loaded becomes a projectile. Check the pins visually every time, not by feel.\n\nEXCAVATORS AND SWING RADIUS: the counterweight swing area is a crush zone. Establish and mark the swing radius, and keep everyone out of it. Never position yourself between a swinging machine and a fixed object such as a wall, truck or trench box.\n\nOVERHEAD POWER LINES: electrocution is one of the Fatal Four. Maintain the required clearance distance from energised lines for the voltage present, use a dedicated spotter when operating near lines, and treat every line as energised. Contact with an overhead line is frequently fatal, and the ground around the machine becomes energised as well — if a machine contacts a line, the operator generally stays in the cab.\n\nUNDERGROUND UTILITIES: call 811 before any digging. Struck gas and electrical services kill crews and shut down neighbourhoods.\n\nLOAD CHARTS: every lifting machine has a rated capacity that varies with reach and configuration. Exceeding it tips the machine. Know the chart for the machine you are running."
+      },
+      {
+        "id": "e5",
+        "title": "Lockout/Tagout and Maintenance",
+        "mins": 15,
+        "content": "Most machine maintenance injuries happen because a machine started, moved, or released stored energy while someone was in it.\n\nHAZARDOUS ENERGY is not just electrical. On paving equipment it includes:\n• Hydraulic pressure held in cylinders and accumulators\n• Gravity — raised lift arms, beds, screeds and buckets\n• Stored mechanical energy in springs\n• Thermal energy in hot components and fluids\n• Pneumatic pressure in air systems\n\nTHE BASIC SEQUENCE before servicing:\n1. Notify affected workers\n2. Shut down the machine using its normal stopping procedure\n3. Isolate the energy source\n4. Apply lock and tag — the person doing the work applies their own lock and keeps the key\n5. Release or restrain stored energy — lower raised components onto blocks or a positive mechanical support, relieve hydraulic pressure, allow hot components to cool\n6. Verify zero energy by attempting a normal start with controls\n\nONE LOCK PER PERSON: every worker servicing the machine applies their own lock. Nobody removes another person's lock. If multiple crews are involved, a group lockout device is used.\n\nRAISED COMPONENTS: never work under a raised bed, bucket, arm or screed supported only by hydraulics. A hose can fail or a valve can drift. Use the manufacturer's mechanical lock, a safety prop, or cribbing rated for the load.\n\nTIRE SERVICING on split-rim and multi-piece wheels is a specialised hazard with its own requirements — these components have killed people during inflation. Use a restraining device and trained personnel.\n\nJUMP STARTING and battery work: batteries produce explosive hydrogen gas. Eye protection is required, and connections are made in the correct order with the final connection away from the battery.\n\nRETURNING TO SERVICE: confirm tools and parts are removed, guards are reinstalled, everyone is clear, then remove locks — each person removing their own — and restore energy. Guards left off after maintenance are how the next person gets hurt."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "How should you search for a suspected hydraulic leak?",
+        "opts": [
+          "Run a hand along the hose",
+          "Use cardboard or paper — never your hand",
+          "Feel for the spray with a bare finger",
+          "Look only, then touch to confirm"
+        ]
+      },
+      {
+        "q": "You must exit a skid steer. The lift arms are raised. What do you do?",
+        "opts": [
+          "Climb out quickly under the arms",
+          "Lower the arms and bucket to the ground first, then exit through the front",
+          "Exit through the rear window",
+          "Have a coworker hold the controls"
+        ]
+      },
+      {
+        "q": "A coworker has hardened hot asphalt on their forearm. You should:",
+        "opts": [
+          "Peel it off immediately",
+          "Cool with water, cover, and get medical care — do not peel it off",
+          "Rub it with solvent",
+          "Wait for it to fall off on its own"
+        ]
+      },
+      {
+        "q": "Bypassing a skid steer seat bar interlock is:",
+        "opts": [
+          "Acceptable for experienced operators",
+          "Fine for short tasks",
+          "Never acceptable — the interlocks prevent crushing deaths",
+          "Allowed with supervisor approval"
+        ]
+      },
+      {
+        "q": "Before servicing a machine with a raised bed or arm, you must:",
+        "opts": [
+          "Trust the hydraulics to hold it",
+          "Support it on a positive mechanical support or cribbing",
+          "Work quickly to reduce exposure",
+          "Ask someone to watch the controls"
+        ]
+      },
+      {
+        "q": "Under lockout/tagout, who removes a worker's lock?",
+        "opts": [
+          "The foreman",
+          "Any crew member once work looks finished",
+          "Only the worker who applied it",
+          "The mechanic on shift"
+        ]
+      },
+      {
+        "q": "The area around a swinging excavator counterweight is:",
+        "opts": [
+          "Safe if you stay low",
+          "A crush zone that must be kept clear",
+          "Only hazardous when digging",
+          "Fine if the operator has seen you once"
+        ]
+      },
+      {
+        "q": "When may a person be lifted in a skid steer bucket or on forks?",
+        "opts": [
+          "For short tasks",
+          "If they hold on tightly",
+          "Never",
+          "With a spotter present"
+        ]
+      },
+      {
+        "q": "You cannot see the roller operator's face. This means:",
+        "opts": [
+          "The operator can still see you",
+          "The operator cannot see you — stay clear and make contact first",
+          "You may pass behind quickly",
+          "It is safe if the alarm is sounding"
+        ]
+      },
+      {
+        "q": "Equipment contacts an overhead power line. The operator should generally:",
+        "opts": [
+          "Jump clear immediately",
+          "Step down carefully using three points of contact",
+          "Stay in the cab until the line is confirmed de-energised",
+          "Walk to the nearest crew member for help"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "classification",
+    "icon": "⚖️",
+    "title": "Worker Classification",
+    "sub": "Employee vs. Contractor vs. Day Labor",
+    "price": "$99",
+    "hours": "2.5",
+    "desc": "The #1 mistake that destroys contractors. One wrong classification costs $50,000+ in IRS penalties, back taxes, and state fines. This course teaches you exactly how to classify every worker correctly in every state.",
+    "audience": "All trades · All states",
+    "modules": [
+      {
+        "id": "c1",
+        "title": "The Three Types of Workers",
+        "mins": 15,
+        "content": "Every worker on your job site falls into one of three categories: Employee (W-2), Independent Contractor (1099), or Statutory Employee. The distinction isn't about what you call them — it's about how they work.\n\nAn Employee works under your direction. You control when, where, and how they work. You provide tools, set hours, and can fire them. You withhold taxes and pay employer FICA.\n\nAn Independent Contractor controls their own methods. They set their own hours, use their own tools, can work for multiple clients, and profit or lose based on their own decisions. You issue a 1099 if you pay them $600+ in a year.\n\nA Statutory Employee is a hybrid — legally treated as an employee for tax withholding but may operate independently. Common in delivery and sales.\n\nThe consequences of misclassification:\n• IRS penalty: 100% of unpaid employment taxes\n• State penalties: vary, but California starts at $5,000-$25,000 PER WORKER\n• Back wages owed: overtime, benefits, workers comp\n• Criminal prosecution in extreme cases\n\nKey principle: when in doubt, classify as Employee. The cost of over-classifying is higher wages. The cost of under-classifying is business-ending penalties."
+      },
+      {
+        "id": "c2",
+        "title": "The IRS 20-Factor Test",
+        "mins": 20,
+        "content": "The IRS uses 20 factors grouped into three categories to determine worker classification. No single factor is decisive — it's the overall picture.\n\nBEHAVIORAL CONTROL (how work is done):\n1. Instructions — do you tell them how to do the work, or just what result you need?\n2. Training — do you train them in your methods?\n3. Integration — is their work integral to your business operations?\n4. Personal services — must they personally do the work, or can they hire subs?\n5. Assistants — do you hire their helpers, or do they?\n6. Continuing relationship — is this ongoing or project-based?\n7. Set hours — do you set their schedule?\n8. Full time — do they work for you full time?\n\nFINANCIAL CONTROL (business economics):\n9. Payment method — hourly/salary (employee) vs. per job (contractor)?\n10. Business expenses — who pays for tools, materials, fuel?\n11. Investment — have they invested in their own equipment?\n12. Profit/loss — can they make a profit or take a loss on the job?\n13. Multiple clients — do they work for others?\n\nRELATIONSHIP TYPE:\n14. Written contracts — what does your agreement say?\n15. Benefits — do you provide insurance, vacation, retirement?\n16. Permanency — is this permanent or for a defined period?\n17. Firing — can you fire them without breach of contract?\n18. Right to quit — can they quit without liability?\n\nIf most factors point to you controlling the work → Employee.\nIf most factors point to them controlling the work → Contractor."
+      },
+      {
+        "id": "c3",
+        "title": "The ABC Test — State by State",
+        "mins": 25,
+        "content": "Several states use the ABC Test, which is STRICTER than the IRS test. Under ABC, a worker is an Employee UNLESS all three conditions are met:\n\nA — The worker is FREE from control and direction in performing the work, both under the contract and in fact.\n\nB — The worker performs work that is OUTSIDE the usual course of your business. (This is the killer — if you're a paving company and the worker does paving, they fail B.)\n\nC — The worker is customarily engaged in an independently established trade, occupation, or business of the same nature.\n\nStates using ABC Test (full or modified):\n• California (AB5 — strictest in the nation)\n• Massachusetts\n• New Jersey (Dynamex decision)\n• Illinois (Employee Classification Act)\n• Connecticut\n• Vermont\n• Several others with variations\n\nThe \"B\" prong is critical for construction: if you're a paving contractor and you hire a \"1099 paver\" — they fail the B test because paving IS your usual course of business. In ABC states, that worker is an employee regardless of what your contract says.\n\nExceptions exist for licensed professionals, certain trades, and specific business-to-business relationships. Check your state's specific exceptions."
+      },
+      {
+        "id": "c4",
+        "title": "Day Labor Laws",
+        "mins": 20,
+        "content": "Day labor is legal in every state but heavily regulated. The rules vary dramatically.\n\nFederal baseline:\n• Day laborers are generally employees, not contractors\n• Minimum wage and overtime laws apply\n• You must maintain records of hours worked\n• Workers comp coverage may be required\n\nState-specific examples:\n\nVirginia: No specific day labor statute. Follows federal guidelines. Workers comp required if 2+ employees.\n\nCalifornia: Day labor is presumed employment under AB5. Must provide workers comp, meal breaks, and written pay notices. Penalties for misclassification start at $5,000.\n\nTexas: No state income tax simplifies withholding. Workers comp is optional (one of few states). But federal wage/hour still applies.\n\nGeorgia: Follows federal guidelines. No state-specific day labor law. Workers comp required for 3+ employees.\n\nRed flags that trigger audits:\n• Using the same \"day laborers\" repeatedly (pattern = employment)\n• Providing tools and equipment to \"day laborers\"\n• Setting hours for \"day laborers\"\n• Not reporting payments over $600\n\nProtection: if you use day labor, document each engagement separately, track hours, ensure you're paying at least minimum wage, and consider them employees for tax purposes."
+      },
+      {
+        "id": "c5",
+        "title": "Contracts That Protect You",
+        "mins": 15,
+        "content": "The right written agreement doesn't guarantee contractor status, but the wrong one guarantees employee status.\n\nEssential Independent Contractor Agreement clauses:\n\n1. Statement of independent relationship — explicitly state they are not an employee\n2. Control — state that they control methods, means, and manner of work\n3. Tools and equipment — they provide their own\n4. Insurance — they carry their own GL and workers comp\n5. Multiple clients — they are free to work for others\n6. No benefits — no insurance, vacation, retirement provided\n7. Payment — per project, not hourly/salary\n8. Termination — per contract terms, not at-will\n9. Taxes — they are responsible for their own\n10. Indemnification — they hold you harmless\n\nCRITICAL: A contract calling someone a \"contractor\" means nothing if you treat them like an employee. The IRS looks at the actual working relationship, not the paper.\n\nEmployee agreements are different:\n• At-will employment statement\n• Job description and duties\n• Compensation and pay schedule\n• Benefits (if applicable)\n• Work hours and location\n• Company policies and handbook reference\n• Confidentiality and non-compete (if applicable)"
+      },
+      {
+        "id": "c6",
+        "title": "Real Cases — What Went Wrong",
+        "mins": 15,
+        "content": "Case 1: Georgia Paving Contractor\nUsed the same 8 \"1099 contractors\" for 3 years. Provided all equipment. Set daily schedule. IRS audit found all 8 were employees. Result: $127,000 in back employment taxes, penalties, and interest. Company closed.\n\nCase 2: California Landscaper\nHired \"independent\" crew leaders who brought their own workers. AB5 audit found crew leaders were employees (failed B test — landscaping IS the company's business). Result: $340,000 in penalties across 3 years of misclassification.\n\nCase 3: Texas Roofing Company\nUsed day laborers from a parking lot. Paid cash. Worker fell from a roof and was seriously injured. No workers comp. OSHA investigated. Result: $67,000 OSHA fine + $450,000 personal injury settlement. Owner personally liable because worker was classified as employee under federal law.\n\nCase 4: Virginia Electrical Contractor\nProperly classified subs with written contracts, separate insurance, own tools, multiple clients. IRS audit confirmed contractor status. No penalties. The difference: real independence, not just paperwork.\n\nThe pattern: companies that lose are controlling the workers but calling them contractors. Companies that win are letting contractors truly operate independently."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Under the IRS test, which factor is MOST important for determining classification?",
+        "opts": [
+          "Written contract",
+          "Who provides the tools",
+          "No single factor — it's the overall picture",
+          "Whether they work full time"
+        ]
+      },
+      {
+        "q": "What does the 'B' prong of the ABC test require?",
+        "opts": [
+          "The worker is free from control",
+          "The work is outside your usual course of business",
+          "The worker has an established business",
+          "The worker has a written contract"
+        ]
+      },
+      {
+        "q": "In California under AB5, a paving company hires a '1099 paver.' What is their likely classification?",
+        "opts": [
+          "Independent contractor",
+          "Statutory employee",
+          "Employee — fails the B prong",
+          "Exempt professional"
+        ]
+      },
+      {
+        "q": "What is the IRS penalty for misclassifying employees as contractors?",
+        "opts": [
+          "$500 per worker",
+          "Warning letter",
+          "Up to 100% of unpaid employment taxes",
+          "10% surcharge"
+        ]
+      },
+      {
+        "q": "Which of these protects contractor status?",
+        "opts": [
+          "Calling them a contractor in the contract",
+          "Having them use your tools but their truck",
+          "They control methods, provide own tools, work for multiple clients",
+          "Paying them per hour but issuing a 1099"
+        ]
+      },
+      {
+        "q": "A 'day laborer' you use 3 days per week for 6 months is most likely classified as:",
+        "opts": [
+          "Day laborer",
+          "Independent contractor",
+          "Employee",
+          "Statutory employee"
+        ]
+      },
+      {
+        "q": "In an ABC test state, how does a worker PASS all three prongs?",
+        "opts": [
+          "Have a written contract calling them independent",
+          "Work outside your core business, be free from control, have their own established business",
+          "Work more than 30 hours per week",
+          "Have their own vehicle"
+        ]
+      },
+      {
+        "q": "What is the BEST protection against misclassification penalties?",
+        "opts": [
+          "Strong written contracts",
+          "When in doubt, classify as employee and pay proper taxes",
+          "Only use day labor",
+          "Hire through a temp agency"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "osha",
+    "icon": "🦺",
+    "title": "OSHA Construction Safety",
+    "sub": "Compliance, Documentation, Prevention",
+    "price": "$149",
+    "hours": "4",
+    "desc": "OSHA fines start at $16,131 per violation. Willful violations hit $161,323. This course covers required safety programs, documentation, and how to survive an inspection.",
+    "audience": "All trades · Foremen & safety officers",
+    "modules": [
+      {
+        "id": "o1",
+        "title": "OSHA Construction Standards Overview",
+        "mins": 20,
+        "content": "OSHA's construction standards are found in 29 CFR 1926. Every construction employer must comply regardless of company size.\n\nThe \"Fatal Four\" — causes of most construction deaths:\n1. Falls (38.7%) — leading cause every year\n2. Struck-by (9.4%) — vehicles, falling objects, swinging loads\n3. Electrocution (7.2%) — contact with power lines, faulty equipment\n4. Caught-in/between (5.4%) — trenching, machinery, collapsing structures\n\nThese four hazards account for over 60% of construction worker deaths. Eliminating them is OSHA's primary enforcement focus.\n\nPenalty structure (2024/2025):\n• Other-than-serious: up to $16,131 per violation\n• Serious: up to $16,131 per violation\n• Willful: $16,131 to $161,323 per violation\n• Repeat: up to $161,323 per violation\n• Failure to abate: $16,131 per day\n\nEvery contractor needs these written programs:\n• Hazard Communication (HazCom)\n• Fall Protection Plan\n• Personal Protective Equipment (PPE) Assessment\n• Emergency Action Plan\n• Silica Exposure Control Plan (if applicable)\n• Heat Illness Prevention Plan\n• Trenching/Excavation Plan (if applicable)"
+      },
+      {
+        "id": "o2",
+        "title": "Fall Protection — The #1 Killer",
+        "mins": 20,
+        "content": "Fall protection is required at 6 feet in construction (lower than the 10-foot general industry threshold).\n\nThree methods of fall protection:\n1. Guardrail systems — 42\" top rail, 21\" mid rail, can withstand 200 lbs force\n2. Safety net systems — installed within 30 feet of working surface\n3. Personal fall arrest systems — harness + lanyard + anchor point rated for 5,000 lbs\n\nFor paving contractors, falls typically occur:\n• Loading/unloading trucks\n• Working on elevated structures (bridges, overpasses)\n• Excavation/trench edges\n• Roof work (for waterproofing, coating)\n\nDocumentation required:\n• Written fall protection plan for each site\n• Training records for each employee\n• Equipment inspection logs (harnesses, lanyards, anchors)\n• Rescue plan — how will you get a fallen worker down?\n\nCommon violations:\n• No fall protection above 6 feet\n• Untrained workers at height\n• Uninspected equipment\n• No rescue plan"
+      },
+      {
+        "id": "o3",
+        "title": "Hazard Communication (HazCom)",
+        "mins": 15,
+        "content": "Every chemical on your job site needs a Safety Data Sheet (SDS). Every worker needs to know what they're working with.\n\nHazCom requirements:\n1. Written HazCom program\n2. SDS for every chemical product (asphalt emulsions, sealcoat, tack coat, solvents, fuels, concrete admixtures)\n3. Labels on all containers\n4. Employee training on hazards\n\nFor paving contractors, common HazCom chemicals:\n• Asphalt emulsions — skin/eye irritant, heated fumes\n• Coal tar sealant — known carcinogen (banned in some cities)\n• Tack coat — flammable, skin irritant\n• Diesel fuel — flammable, skin irritant\n• Concrete release agents — varies by product\n• Line striping paint — VOCs, respiratory hazard\n\nTraining must cover:\n• Location of SDS sheets\n• How to read an SDS\n• What PPE is required for each chemical\n• What to do if exposed\n• Emergency procedures for spills"
+      },
+      {
+        "id": "o4",
+        "title": "Silica Exposure — New Enforcement Priority",
+        "mins": 20,
+        "content": "Crystalline silica exposure is OSHA's fastest-growing enforcement area. Cutting, grinding, or drilling concrete, asphalt, brick, or stone generates silica dust.\n\nThe rule: if workers are exposed above 25 μg/m³ (action level), you must have a written Exposure Control Plan.\n\nConstruction activities that generate silica:\n• Concrete cutting and sawing\n• Asphalt milling\n• Brick/block cutting\n• Grinding concrete surfaces\n• Jackhammering\n• Drilling into concrete/masonry\n\nTable 1 compliance (simplified):\nOSHA provides Table 1 — specific control methods for common tasks. If you follow Table 1 exactly, you don't need air monitoring.\n\nExample: Handheld power saw cutting concrete\n→ Use saw with integrated water delivery system\n→ Operate and maintain per manufacturer\n→ No exposure monitoring needed if following Table 1\n\nIf NOT following Table 1:\n→ Must conduct air monitoring\n→ Must have a written Exposure Control Plan\n→ Medical surveillance for workers above PEL\n→ Respirator program required\n\nPenalties for silica violations are among the highest OSHA issues. Multiple citations per site are common."
+      },
+      {
+        "id": "o5",
+        "title": "Heat Illness Prevention",
+        "mins": 15,
+        "content": "OSHA is actively developing a federal heat standard. Several states already enforce their own (California, Washington, Oregon, Minnesota).\n\nCurrent federal requirement: General Duty Clause — employers must provide a workplace free from recognized hazards. Heat IS a recognized hazard in construction.\n\nOSHA's recommended program:\n\nWater: Cold water available at all times. Minimum 1 quart per worker per hour.\n\nRest: Shade or cool-down area available. Mandatory breaks when heat index exceeds thresholds.\n\nShade: Access to shade within 2 minutes when temp exceeds 80°F.\n\nAcclimatization: New workers or those returning from absence — gradually increase workload over 7-14 days.\n\nTraining: Every worker must know:\n• Signs and symptoms of heat illness\n• How to respond to a coworker showing symptoms\n• How to call for emergency help\n• Their right to take a break without retaliation\n\nHeat illness stages:\n1. Heat cramps — muscle cramps, sweating\n2. Heat exhaustion — heavy sweating, weakness, nausea, dizziness\n3. Heat stroke — body temp >104°F, confusion, loss of consciousness — THIS IS FATAL WITHOUT IMMEDIATE TREATMENT\n\nDocumentation: log all heat-related incidents, breaks taken, training provided, and acclimatization schedules."
+      },
+      {
+        "id": "o6",
+        "title": "Trenching and Excavation",
+        "mins": 15,
+        "content": "Trenching kills more construction workers than most people realize. A cubic yard of soil weighs 3,000+ pounds. A trench collapse is almost always fatal.\n\nOSHA rules (29 CFR 1926 Subpart P):\n\nDepth triggers:\n• Under 5 feet: protection required if hazardous conditions exist\n• 5 to 20 feet: protective system REQUIRED (sloping, shoring, or trench box)\n• Over 20 feet: must be designed by a registered professional engineer\n\nCompetent Person: EVERY excavation must have a designated competent person who:\n• Identifies hazards\n• Inspects the excavation daily and after rain\n• Has authority to stop work immediately\n• Classifies soil type (Type A, B, or C)\n\nSoil classification determines protection method:\n• Type A (stable, cohesive): 3/4:1 slope\n• Type B (medium stability): 1:1 slope\n• Type C (granular, loose): 1.5:1 slope\n\nFor paving contractors, excavation typically involves:\n• Full-depth removal and replacement\n• Utility trenching\n• Base preparation for new construction\n• Drainage installation\n\nALWAYS call 811 before digging. Underground utilities kill."
+      },
+      {
+        "id": "o7",
+        "title": "Tailgate Safety Meetings",
+        "mins": 10,
+        "content": "A tailgate safety meeting is a brief (5-15 minute) crew meeting at the start of each work day or before starting a new task. OSHA doesn't explicitly require them, but they are the best documentation of your safety program.\n\nFormat:\n1. Topic of the day (specific to today's work)\n2. Hazards to watch for\n3. Required PPE\n4. Emergency procedures\n5. Questions from crew\n6. Sign-in sheet\n\nSample topics for paving crews:\n• Hot asphalt burn prevention\n• Traffic control zone setup\n• Rolling equipment blind spots\n• Heat illness prevention (summer)\n• Silica dust exposure from milling\n• Backing safety — use a spotter\n• Proper lifting technique for manhole adjustments\n\nDocumentation is everything:\n• Date, time, location, project name\n• Topic covered\n• Attendee signatures (every person on site signs)\n• Keep records for minimum 5 years\n\nWhen OSHA inspects, the first thing they ask for is your safety meeting documentation. If you have a stack of signed tailgate meeting records, it demonstrates a safety culture. If you have nothing, every violation becomes \"willful\" — $161,323 per occurrence."
+      },
+      {
+        "id": "o8",
+        "title": "PPE Requirements",
+        "mins": 10,
+        "content": "Personal Protective Equipment is the LAST line of defense, not the first. OSHA's hierarchy of controls:\n\n1. Elimination — remove the hazard\n2. Substitution — replace with less hazardous\n3. Engineering controls — isolate workers from hazard\n4. Administrative controls — change work practices\n5. PPE — worn by the worker\n\nRequired PPE for construction:\n\nHead: Hard hat (Type I top impact, Type II top and side) — required whenever overhead hazards exist or objects could fall\n\nEyes: Safety glasses (ANSI Z87.1) — required during cutting, grinding, chipping, or when debris is generated\n\nHearing: Protection required when noise exceeds 85 dB for 8 hours. Asphalt pavers, rollers, and saws typically exceed this.\n\nHands: Gloves appropriate to hazard — heat-resistant for hot asphalt, chemical-resistant for sealcoat/tack, cut-resistant for handling sharp materials\n\nFeet: Steel-toe boots minimum. For paving — heat-resistant soles rated for hot asphalt (250°F+)\n\nVisibility: High-visibility vest required for all workers exposed to traffic or mobile equipment. ANSI/ISEA 107 Class 2 minimum.\n\nRespiratory: Required when airborne hazards exceed PEL (silica, asphalt fumes in enclosed spaces). Must have a written respiratory protection program.\n\nEmployer must: assess hazards, select appropriate PPE, provide PPE at no cost, train workers on proper use, maintain and replace as needed."
+      },
+      {
+        "id": "o9",
+        "title": "OSHA 300 Log Management",
+        "mins": 10,
+        "content": "Every employer with 11+ employees must maintain OSHA injury and illness records.\n\nThree forms:\n• OSHA 300 — Log of injuries and illnesses (running log for the year)\n• OSHA 300A — Summary (posted February 1 through April 30 each year)\n• OSHA 301 — Individual incident report (detailed form for each recordable case)\n\nWhat's recordable:\n• Any work-related death\n• Days away from work\n• Restricted work or transfer\n• Medical treatment beyond first aid\n• Loss of consciousness\n• Significant injury/illness diagnosed by physician\n\nWhat's NOT recordable:\n• First aid treatment only\n• Visits to doctor for observation/counseling only\n• Diagnostic procedures (X-rays, blood tests)\n• Tetanus shots\n• OTC medications at nonprescription strength\n\nElectronic reporting: establishments with 20+ employees in certain industries must electronically submit 300A data annually to OSHA.\n\nRetention: keep all records for 5 years following the year they cover.\n\nDuring an inspection, OSHA will request your 300 log. Having it accurate and current demonstrates compliance. Not having it is an automatic citation."
+      },
+      {
+        "id": "o10",
+        "title": "Surviving an OSHA Inspection",
+        "mins": 15,
+        "content": "OSHA can inspect your job site without notice. Knowing your rights and responsibilities determines whether you get a warning or a $161,323 citation.\n\nOSHA inspection triggers:\n• Fatality or hospitalization (mandatory investigation)\n• Worker complaint (formal or informal)\n• Referral from another agency\n• Planned/programmed inspection (high-hazard industries)\n• Follow-up from previous inspection\n\nYour rights during an inspection:\n1. Ask for credentials — verify the inspector is real OSHA\n2. You MAY accompany the inspector (and should)\n3. You MAY ask why they're inspecting\n4. You MAY take notes and photos alongside the inspector\n5. You may NOT refuse entry (they'll get a warrant)\n6. You may NOT coach workers on what to say\n7. Workers have the right to speak privately with the inspector\n\nDuring the walkaround:\n• Be cooperative but don't volunteer information\n• Take the same photos the inspector takes\n• Note everything they look at, ask about, or comment on\n• Have your competent person present\n• Have your safety documentation ready (300 log, tailgate meeting records, training records, written programs)\n\nAfter the inspection:\n• You'll receive citations by mail within 6 months\n• You have 15 working days to contest\n• Informal conference can reduce penalties 30-50%\n• Abatement must be completed by the date specified\n\nBest defense: a stack of tailgate meeting records, current training documentation, written safety programs, and a clean 300 log. These demonstrate a safety culture that inspectors respect."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What are OSHA's 'Fatal Four' in construction?",
+        "opts": [
+          "Falls, struck-by, electrocution, caught-in/between",
+          "Fire, collapse, drowning, heat stroke",
+          "Chemical, radiation, noise, vibration",
+          "Equipment failure, falls, traffic, weather"
+        ]
+      },
+      {
+        "q": "At what height is fall protection REQUIRED in construction?",
+        "opts": [
+          "4 feet",
+          "6 feet",
+          "10 feet",
+          "15 feet"
+        ]
+      },
+      {
+        "q": "What is the maximum OSHA penalty for a willful violation?",
+        "opts": [
+          "$16,131",
+          "$50,000",
+          "$100,000",
+          "$161,323"
+        ]
+      },
+      {
+        "q": "Which is TRUE about silica exposure in construction?",
+        "opts": [
+          "Only applies to concrete work",
+          "Following Table 1 eliminates need for air monitoring",
+          "Only affects workers over age 50",
+          "Silica dust is harmless when wet"
+        ]
+      },
+      {
+        "q": "At what trench depth is a protective system REQUIRED?",
+        "opts": [
+          "Any depth",
+          "4 feet",
+          "5 feet",
+          "10 feet"
+        ]
+      },
+      {
+        "q": "What is the FIRST thing OSHA asks for during an inspection?",
+        "opts": [
+          "Your business license",
+          "Worker immigration status",
+          "Safety meeting documentation and 300 log",
+          "Equipment purchase receipts"
+        ]
+      },
+      {
+        "q": "Heat stroke body temperature threshold is:",
+        "opts": [
+          "100°F",
+          "102°F",
+          "104°F",
+          "106°F"
+        ]
+      },
+      {
+        "q": "How long must OSHA 300 logs be retained?",
+        "opts": [
+          "1 year",
+          "3 years",
+          "5 years",
+          "10 years"
+        ]
+      }
+    ]
+  }
+]
