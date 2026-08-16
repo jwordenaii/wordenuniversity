@@ -194,10 +194,26 @@ export default function App() {
           <div style={{ fontFamily: S.sr, fontSize: 'clamp(2rem,5vw,2.75rem)', color: '#e0e2e8', lineHeight: 1.1, marginBottom: 12 }}>
             Worden <span style={{ color: S.am }}>University</span>
           </div>
-          <p style={{ fontSize: 13, color: S.dm, lineHeight: 1.8, marginBottom: 28 }}>
-            Crew training and certification for J. Worden &amp; Sons. Enter your name and
-            work email so your completed training is recorded against you. Certificates
-            are issued by the company and verifiable by number.
+          <p style={{ fontSize: 14, color: S.tx, lineHeight: 1.8, marginBottom: 14 }}>
+            Contractor training for the working man.
+          </p>
+          <p style={{ fontSize: 13, color: S.dm, lineHeight: 1.8, marginBottom: 18 }}>
+            Six courses written inside a paving company that has run crews since 1984 —
+            by people who have laid mat and stood in a work zone, not by a compliance
+            office. Compaction, work zones, DOT, equipment, OSHA, and how you are
+            classified and paid. Real exams. Certificates you can hand an employer.
+          </p>
+          <p style={{
+            fontSize: 12.5, color: S.gn, background: `${S.gn}0d`,
+            border: `1px solid ${S.gn}26`, borderRadius: 6,
+            padding: '11px 13px', lineHeight: 1.7, marginBottom: 24,
+          }}>
+            <strong>Free.</strong> Every course, every exam, every certificate.
+            No card, no trial, no catch.
+          </p>
+          <p style={{ fontSize: 12, color: S.dm, lineHeight: 1.7, marginBottom: 22 }}>
+            Enter your name and work email so your training is recorded against you and
+            verifiable by number.
           </p>
           <form
             onSubmit={(e) => {
@@ -255,6 +271,7 @@ export default function App() {
             <div style={{ fontSize: 13, color: S.dm, lineHeight: 1.8, maxWidth: 540, marginBottom: 22 }}>
               {identity.name} — complete every module, then pass the exam at 80% to earn
               a certificate. Certificates are valid for one year and expire for recertification.
+              <strong style={{ color: S.gn }}> All courses are free.</strong>
             </div>
             <div style={{ display: 'flex', gap: 24, flexWrap: 'wrap' }}>
               {[
@@ -634,7 +651,8 @@ function Shell({ children, online, storageOk, identity, certCount = 0, pending =
       <main style={{ maxWidth: 800, margin: '0 auto', padding: '0 20px' }}>{children}</main>
 
       <footer style={{ borderTop: `1px solid ${S.bd}`, padding: 20, textAlign: 'center', fontSize: 10, color: 'rgba(255,255,255,0.18)', lineHeight: 1.9 }}>
-        © {new Date().getFullYear()} Worden University — a training program of J. Worden &amp; Sons Paving LLC
+        © {new Date().getFullYear()} Worden University — contractor training for the working man,
+        from J. Worden &amp; Sons Paving LLC. Paving since 1984.
         <br />
         Certificates record completion of this training only. They are not a substitute for
         any licence, card or certification required by OSHA, a state DOT, or a project specification.

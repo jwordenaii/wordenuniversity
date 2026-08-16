@@ -4,7 +4,6 @@
     "icon": "🛣️",
     "title": "Asphalt Paving Fundamentals",
     "sub": "The Worden Standard — Base, Mat & Compaction",
-    "price": "$199",
     "hours": "3.5",
     "desc": "The core trade course. Why mats fail, what the numbers on the spec sheet actually mean, and the four Worden Standards that are not negotiable on any Worden job. Required for every paving crew member before running a screed or a roller.",
     "audience": "Paving crews · Foremen · Estimators",
@@ -137,14 +136,14 @@
           "Continue but add extra tack"
         ]
       }
-    ]
+    ],
+    "access": "free"
   },
   {
     "id": "trafficcontrol",
     "icon": "🚧",
     "title": "Work Zone Traffic Control",
     "sub": "MUTCD Part 6 · Flagging · Setup",
-    "price": "$149",
     "hours": "2.5",
     "desc": "Work zones kill crew members and motorists every year, and struck-by is one of OSHA's Fatal Four. This course covers temporary traffic control layout, flagger procedure, and the setup and takedown sequence that keeps a crew alive.",
     "audience": "All field crew · Flaggers · Foremen",
@@ -271,14 +270,14 @@
           "Workers may cross behind if they hurry"
         ]
       }
-    ]
+    ],
+    "access": "free"
   },
   {
     "id": "dot",
     "icon": "🚛",
     "title": "DOT Compliance for Crew Drivers",
     "sub": "CDL · Medical Cards · Hours of Service",
-    "price": "$149",
     "hours": "2.5",
     "desc": "A driver put out of service takes a truck and a crew with him. This course covers what triggers CDL requirements, how the DOT medical card works, hours of service including the short-haul exception, and the inspection items that most often shut a paving truck down.",
     "audience": "Drivers · Foremen · Dispatch",
@@ -405,14 +404,14 @@
           "Wait until after 90 days"
         ]
       }
-    ]
+    ],
+    "access": "free"
   },
   {
     "id": "equipment",
     "icon": "⚙️",
     "title": "Equipment Safety & Operation",
     "sub": "Pavers · Rollers · Skid Steers · Loaders",
-    "price": "$149",
     "hours": "2.5",
     "desc": "Caught-in/between and struck-by are two of OSHA's Fatal Four, and both live around heavy equipment. This course covers pre-operation inspection, safe operation of the machines a paving crew touches daily, hot asphalt hazards, and lockout/tagout for maintenance.",
     "audience": "Operators · Ground crew · Foremen",
@@ -539,14 +538,14 @@
           "Walk to the nearest crew member for help"
         ]
       }
-    ]
+    ],
+    "access": "free"
   },
   {
     "id": "classification",
     "icon": "⚖️",
     "title": "Worker Classification",
     "sub": "Employee vs. Contractor vs. Day Labor",
-    "price": "$99",
     "hours": "2.5",
     "desc": "The #1 mistake that destroys contractors. One wrong classification costs $50,000+ in IRS penalties, back taxes, and state fines. This course teaches you exactly how to classify every worker correctly in every state.",
     "audience": "All trades · All states",
@@ -661,14 +660,14 @@
           "Hire through a temp agency"
         ]
       }
-    ]
+    ],
+    "access": "free"
   },
   {
     "id": "osha",
     "icon": "🦺",
     "title": "OSHA Construction Safety",
     "sub": "Compliance, Documentation, Prevention",
-    "price": "$149",
     "hours": "4",
     "desc": "OSHA fines start at $16,131 per violation. Willful violations hit $161,323. This course covers required safety programs, documentation, and how to survive an inspection.",
     "audience": "All trades · Foremen & safety officers",
@@ -807,6 +806,7 @@
           "10 years"
         ]
       }
-    ]
+    ],
+    "access": "free"
   }
 ]
